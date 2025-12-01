@@ -1,0 +1,17 @@
+text,intent
+hello,greeting
+hi,greeting
+hey,greeting
+aslama,greeting
+how are you, smalltalk
+what is your name, ask_name
+who are you,ask_name
+bye,goodbye
+see you,goodbye
+beslama,goodbye
+exit,goodbye
+what is the weather,ask_weather
+tell me a joke,ask_joke
+i feel sad,emotion_negative
+i am happy today,emotion_positive
+i am stressed,emotion_negative
